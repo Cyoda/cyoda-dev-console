@@ -61,18 +61,18 @@ minimumReleaseAgeExclude:
 # `>=0.45 <0.58`, so 0.57.0 sits just under the ceiling and going to 0.58 needs a
 # workflow-monaco release first.
 catalog:
-  "@playwright/test": 1.65.0
+  "@playwright/test": 1.65.1
   "@testing-library/react": 16.3.3
   "@types/node": 26.6.6
   "@types/react": 19.3.0
   "@types/react-dom": 19.3.0
   "@eslint/js": 10.0.1
-  "@typescript-eslint/eslint-plugin": 8.72.2
-  "@typescript-eslint/parser": 8.72.2
+  "@typescript-eslint/eslint-plugin": 8.73.0
+  "@typescript-eslint/parser": 8.73.0
   "@vitejs/plugin-react": 6.3.0
-  eslint: 10.14.0
+  eslint: 10.15.0
   monaco-editor: 0.57.0
-  prettier: 3.9.10
+  prettier: 3.10.1
   react: 19.3.1
   react-dom: 19.3.1
   reactflow: 11.11.4
